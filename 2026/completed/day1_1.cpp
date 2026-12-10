@@ -20,7 +20,6 @@ int main(){
       top3[0] = {e,c};
     }
 
-    // reshuffle
     for(ll i=0; i<2; ++i){
       if(top3[i].second > top3[i+1].second) swap(top3[i], top3[i+1]); 
       else break;
